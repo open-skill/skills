@@ -1,0 +1,19 @@
+name: naming-expert
+description: Suggest clear, semantic, and consistent names for variables, functions, and classes.
+version: 1.0.0
+triggers:
+  commands:
+    - name-this
+    - rename
+  keywords:
+    - naming suggestion
+    - rename variable
+    - better name for
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini

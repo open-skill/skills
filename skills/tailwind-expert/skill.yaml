@@ -1,0 +1,25 @@
+name: tailwind-expert
+description: Suggest and refactor CSS to Tailwind utility classes.
+version: 1.0.0
+triggers:
+  globs:
+    - "**/*.css"
+    - "**/*.jsx"
+    - "**/*.tsx"
+    - "**/*.html"
+    - "**/*.vue"
+  commands:
+    - tailwind
+    - tailwind-refactor
+  keywords:
+    - convert to tailwind
+    - tailwind class
+    - css to tailwind
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini

@@ -79,6 +79,10 @@ npx ai-agent-skills install open-skill/skills
 | `error-message-writer` | UX-friendly error message generation |
 | `dockerfile-generator` | Optimized Dockerfile creation |
 | `readme-generator` | Comprehensive README generation |
+| `tailwind-expert` | Tailwind CSS suggestions & refactoring |
+| `accessibility-audit` | WCAG accessibility compliance check |
+| `github-actions` | Generate CI/CD workflows |
+| `naming-expert` | Suggest semantic variable/function names |
 
 ## Defining a Skill
 

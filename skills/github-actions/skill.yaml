@@ -1,0 +1,22 @@
+name: github-actions
+description: Generate GitHub Actions workflows for CI/CD pipeline.
+version: 1.0.0
+triggers:
+  globs:
+    - "**/.github/workflows/*.yml"
+  commands:
+    - gh-action
+    - ci-cd
+  keywords:
+    - github actions
+    - create workflow
+    - ci pipeline
+    - deploy action
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini

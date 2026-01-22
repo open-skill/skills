@@ -1,0 +1,25 @@
+name: accessibility-audit
+description: Review code for WCAG accessibility compliance.
+version: 1.0.0
+triggers:
+  globs:
+    - "**/*.jsx"
+    - "**/*.tsx"
+    - "**/*.html"
+    - "**/*.vue"
+  commands:
+    - a11y
+    - access-check
+  keywords:
+    - accessibility check
+    - wcag
+    - screen reader
+    - aria label
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini
