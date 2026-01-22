@@ -1,0 +1,28 @@
+{
+  "name": "unified-skills",
+  "version": "0.1.0",
+  "description": "A unified skills system for AI-native IDEs (Claude, Copilot, Cursor, Windsurf, Trae, Kiro)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "gen-skills": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "biome check .",
+    "test": "vitest"
+  },
+  "keywords": ["ai", "skills", "claude", "copilot", "cursor", "windsurf", "trae", "kiro"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "dependencies": {
+    "commander": "^13.0.0",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.0"
+  }
+}

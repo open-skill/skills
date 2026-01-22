@@ -1,0 +1,67 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Unified Skill Schema",
+  "description": "Schema for defining skills compatible with multiple AI IDEs",
+  "type": "object",
+  "required": ["name", "description", "version"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Unique identifier for the skill (kebab-case)",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "description": {
+      "type": "string",
+      "description": "Brief description of what the skill does"
+    },
+    "version": {
+      "type": "string",
+      "description": "Semantic version of the skill",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "author": {
+      "type": "string",
+      "description": "Author name or organization"
+    },
+    "license": {
+      "type": "string",
+      "description": "SPDX license identifier",
+      "default": "MIT"
+    },
+    "triggers": {
+      "type": "object",
+      "description": "Define when the skill should be activated",
+      "properties": {
+        "globs": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "File patterns that trigger this skill (for Cursor/Windsurf)"
+        },
+        "commands": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Slash commands that invoke this skill"
+        },
+        "keywords": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Keywords in user prompts that suggest this skill"
+        }
+      }
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["claude", "copilot", "cursor", "windsurf", "trae", "kiro", "gemini", "openai"]
+      },
+      "description": "Target platforms for this skill",
+      "default": ["claude", "copilot", "cursor", "windsurf"]
+    },
+    "config": {
+      "type": "object",
+      "description": "Skill-specific configuration options",
+      "additionalProperties": true
+    }
+  }
+}

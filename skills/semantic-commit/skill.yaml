@@ -1,0 +1,12 @@
+name: "semantic-commit"
+description: "Generates semantic commit messages based on staged changes."
+version: "1.0.0"
+triggers:
+  globs: ["**/.git/**"]
+  commands: ["/commit"]
+platforms:
+  - claude
+  - cursor
+  - windsurf
+config:
+  style: "conventional-commits"

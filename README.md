@@ -1,0 +1,111 @@
+# Unified Skills
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue?logo=typescript)](https://typescriptlang.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+**Define once, deploy everywhere.**
+
+A unified skill definition system for AI-native IDEs. Write your skills in a standard YAML+Markdown format and compile them for any supported platform.
+
+## Supported Platforms
+
+| Platform | Format | Status |
+|----------|--------|--------|
+| Claude Code | `SKILL.md` | ✅ Supported |
+| GitHub Copilot | `SKILL.md` | ✅ Supported |
+| OpenAI Codex | `SKILL.md` | ✅ Supported |
+| Cursor | `.mdc` rules | ✅ Supported |
+| Windsurf | `.windsurfrules` | ✅ Supported |
+| Trae | Agent Definitions | 🚧 Planned |
+| Kiro | Powers | 🚧 Planned |
+| Gemini Code Assist | Prompts | 🚧 Planned |
+
+## Quick Start
+
+### Installation
+
+```bash
+npm install
+npm run build
+```
+
+### Usage
+
+**List available skills:**
+```bash
+node dist/cli.js list
+```
+
+**Compile a skill for a specific platform:**
+```bash
+node dist/cli.js compile skills/semantic-commit --target cursor --out ./build
+```
+
+**Install a skill into your project (auto-detects IDE):**
+```bash
+node dist/cli.js install semantic-commit
+```
+
+## Defining a Skill
+
+Create a folder in `skills/` with:
+
+1.  `skill.yaml` - Metadata
+2.  `instructions.md` - The core prompt/instructions
+
+### Example: `skills/my-skill/skill.yaml`
+
+```yaml
+name: "my-skill"
+description: "A helpful skill."
+version: "1.0.0"
+triggers:
+  globs: ["*.py"]
+  commands: ["/myskill"]
+platforms:
+  - claude
+  - cursor
+  - windsurf
+```
+
+### Example: `skills/my-skill/instructions.md`
+
+```markdown
+# My Skill
+
+You are an expert at doing the thing.
+
+## Rules
+1. Do the thing well.
+2. Be helpful.
+```
+
+## Project Structure
+
+```
+unified-skills/
+├── src/
+│   ├── cli.ts             # CLI Entry Point
+│   ├── compiler/          # Platform Generators
+│   │   ├── index.ts       # Main compiler logic
+│   │   ├── claude.ts      # Claude/Copilot/OpenAI generator
+│   │   ├── cursor.ts      # Cursor generator
+│   │   ├── windsurf.ts    # Windsurf generator
+│   │   └── installer.ts   # Auto-install logic
+│   └── schema/            # Zod + JSON Schema Definitions
+├── skills/                # Skill definitions
+│   └── semantic-commit/   # Example skill
+└── package.json
+```
+
+## Contributing
+
+We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details on:
+
+*   How to add a new skill
+*   How to add support for a new platform
+*   Development workflow
+
+## License
+
+MIT
