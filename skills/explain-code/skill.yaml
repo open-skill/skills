@@ -1,0 +1,22 @@
+name: explain-code
+description: Explain complex code, algorithms, or architecture in simple terms.
+version: 1.0.0
+triggers:
+  commands:
+    - explain
+    - what-is-this
+  keywords:
+    - explain code
+    - how does this work
+    - what does this do
+    - walk me through
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini
+config:
+  language: typescript

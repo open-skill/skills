@@ -1,0 +1,22 @@
+name: security-audit
+description: Analyze code for common security vulnerabilities (OWASP Top 10) and suggest fixes.
+version: 1.0.0
+triggers:
+  commands:
+    - audit
+    - security-check
+  keywords:
+    - check security
+    - find vulnerabilities
+    - is this safe
+    - security audit
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini
+config:
+  language: typescript

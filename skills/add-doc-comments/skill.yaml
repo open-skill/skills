@@ -1,0 +1,22 @@
+name: add-doc-comments
+description: Add comprehensive documentation comments (JSDoc, TSDoc, docstrings) to code.
+version: 1.0.0
+triggers:
+  commands:
+    - add-docs
+    - doc-comments
+  keywords:
+    - add comments
+    - document code
+    - jsdoc
+    - tsdoc
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini
+config:
+  language: typescript

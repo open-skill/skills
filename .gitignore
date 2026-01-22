@@ -5,3 +5,4 @@ build
 *.log
 .skills_analysis
 tmp-npm-cache
+test-output/

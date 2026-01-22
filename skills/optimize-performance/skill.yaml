@@ -1,0 +1,22 @@
+name: optimize-performance
+description: specific performance optimization suggestions for code, focusing on time and space complexity.
+version: 1.0.0
+triggers:
+  commands:
+    - optimize
+    - perf-check
+  keywords:
+    - improve performance
+    - optimize speed
+    - make it faster
+    - reduce memory
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini
+config:
+  language: typescript

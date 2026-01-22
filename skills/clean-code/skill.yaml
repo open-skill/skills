@@ -1,0 +1,22 @@
+name: clean-code
+description: Analyze code for Clean Code principles and suggest improvements.
+version: 1.0.0
+triggers:
+  commands:
+    - clean-code
+    - refactor
+  keywords:
+    - clean code
+    - refactor
+    - improve code
+    - code quality
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini
+config:
+  language: typescript

@@ -16,9 +16,9 @@ A unified skill definition system for AI-native IDEs. Write your skills in a sta
 | OpenAI Codex | `SKILL.md` | ✅ Supported |
 | Cursor | `.mdc` rules | ✅ Supported |
 | Windsurf | `.windsurfrules` | ✅ Supported |
-| Trae | Agent Definitions | 🚧 Planned |
-| Kiro | Powers | 🚧 Planned |
-| Gemini Code Assist | Prompts | 🚧 Planned |
+| Trae | Agent Definitions | ✅ Supported |
+| Kiro | Powers | ✅ Supported |
+| Gemini Code Assist | Prompts | ✅ Supported |
 
 ## Quick Start
 
@@ -45,6 +45,31 @@ node dist/cli.js compile skills/semantic-commit --target cursor --out ./build
 ```bash
 node dist/cli.js install semantic-commit
 ```
+
+## One-Click Installation (agentskills.io)
+
+Install any skill directly using the `ai-agent-skills` CLI:
+
+```bash
+# Install a specific skill
+npx ai-agent-skills install open-skill/skills/semantic-commit
+
+# Install all skills from this repo
+npx ai-agent-skills install open-skill/skills
+```
+
+### Available Skills
+
+| Skill | Description |
+|-------|-------------|
+| `semantic-commit` | Generates semantic commit messages |
+| `clean-code` | Clean Code principles & refactoring |
+| `add-doc-comments` | Auto-generate JSDoc/TSDoc comments |
+| `generate-tests` | Generate comprehensive unit tests |
+| `debug-helper` | Root cause analysis for bugs |
+| `security-audit` | OWASP Top 10 vulnerability check |
+| `optimize-performance` | Performance bottleneck analysis |
+| `explain-code` | Explain complex code simply |
 
 ## Defining a Skill
 

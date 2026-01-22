@@ -1,0 +1,22 @@
+name: generate-tests
+description: Generate comprehensive unit tests for the provided code.
+version: 1.0.0
+triggers:
+  commands:
+    - test-gen
+    - generate-tests
+  keywords:
+    - write tests
+    - create tests
+    - unit tests
+    - test this
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini
+config:
+  language: typescript

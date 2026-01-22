@@ -1,0 +1,22 @@
+name: debug-helper
+description: Analyze errors, stack traces, and buggy code to provide root cause analysis and fixes.
+version: 1.0.0
+triggers:
+  commands:
+    - debug
+    - fix-bug
+  keywords:
+    - debug help
+    - fix error
+    - analyze crash
+    - ignore error
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini
+config:
+  language: typescript
