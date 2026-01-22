@@ -1,0 +1,19 @@
+name: convert-to-typescript
+description: Convert JavaScript code to TypeScript with proper types.
+version: 1.0.0
+triggers:
+  commands:
+    - to-ts
+    - convert-ts
+  keywords:
+    - convert to typescript
+    - add types
+    - typescript migration
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini

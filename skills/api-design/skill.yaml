@@ -1,0 +1,20 @@
+name: api-design
+description: Design RESTful APIs with best practices and OpenAPI specifications.
+version: 1.0.0
+triggers:
+  commands:
+    - api-design
+    - design-api
+  keywords:
+    - design api
+    - rest api
+    - openapi
+    - api spec
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini

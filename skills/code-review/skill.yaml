@@ -1,0 +1,19 @@
+name: code-review
+description: Perform thorough code reviews with actionable feedback.
+version: 1.0.0
+triggers:
+  commands:
+    - review
+    - code-review
+  keywords:
+    - review this
+    - check this code
+    - code review
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini

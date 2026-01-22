@@ -1,0 +1,19 @@
+name: git-pr-description
+description: Generate comprehensive pull request descriptions from code changes.
+version: 1.0.0
+triggers:
+  commands:
+    - pr-desc
+    - pr-description
+  keywords:
+    - write pr description
+    - pull request description
+    - describe this pr
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini
