@@ -1,0 +1,21 @@
+name: dockerfile-generator
+description: Generate optimized Dockerfiles for various applications.
+version: 1.0.0
+triggers:
+  globs:
+    - "**/Dockerfile"
+    - "**/docker-compose.yml"
+  commands:
+    - dockerfile
+  keywords:
+    - create dockerfile
+    - docker setup
+    - containerize
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini

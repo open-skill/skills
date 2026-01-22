@@ -1,0 +1,18 @@
+name: error-message-writer
+description: Write clear, actionable error messages for users.
+version: 1.0.0
+triggers:
+  commands:
+    - error-msg
+  keywords:
+    - write error message
+    - user error
+    - error text
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini

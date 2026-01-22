@@ -69,7 +69,16 @@ npx ai-agent-skills install open-skill/skills
 | `debug-helper` | Root cause analysis for bugs |
 | `security-audit` | OWASP Top 10 vulnerability check |
 | `optimize-performance` | Performance bottleneck analysis |
-| `explain-code` | Explain complex code simply |
+| `code-review` | Thorough code review with actionable feedback |
+| `api-design` | RESTful API design with OpenAPI |
+| `convert-to-typescript` | JS to TS migration with strict typing |
+| `git-pr-description` | Generate PR descriptions from diffs |
+| `react-best-practices` | Modern React patterns & performance |
+| `sql-query-optimizer` | SQL performance analysis & indexing |
+| `regex-helper` | Create, explain & debug regex |
+| `error-message-writer` | UX-friendly error message generation |
+| `dockerfile-generator` | Optimized Dockerfile creation |
+| `readme-generator` | Comprehensive README generation |
 
 ## Defining a Skill
 

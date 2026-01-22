@@ -1,0 +1,20 @@
+name: sql-query-optimizer
+description: Optimize SQL queries for better performance.
+version: 1.0.0
+triggers:
+  globs:
+    - "**/*.sql"
+  commands:
+    - optimize-sql
+  keywords:
+    - optimize query
+    - slow query
+    - sql performance
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini

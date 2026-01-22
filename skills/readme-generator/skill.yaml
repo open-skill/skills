@@ -1,0 +1,21 @@
+name: readme-generator
+description: Generate comprehensive README.md files for projects.
+version: 1.0.0
+triggers:
+  globs:
+    - "**/README.md"
+  commands:
+    - readme
+    - gen-readme
+  keywords:
+    - create readme
+    - write readme
+    - project readme
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini

@@ -1,0 +1,19 @@
+name: regex-helper
+description: Create, explain, and debug regular expressions.
+version: 1.0.0
+triggers:
+  commands:
+    - regex
+    - regex-help
+  keywords:
+    - regex
+    - regular expression
+    - pattern match
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini

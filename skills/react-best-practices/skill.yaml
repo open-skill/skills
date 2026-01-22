@@ -1,0 +1,21 @@
+name: react-best-practices
+description: Apply React best practices and modern patterns to components.
+version: 1.0.0
+triggers:
+  globs:
+    - "**/*.jsx"
+    - "**/*.tsx"
+  commands:
+    - react-review
+  keywords:
+    - react best practices
+    - improve react
+    - react patterns
+platforms:
+  - claude
+  - cursor
+  - windsurf
+  - openai
+  - trae
+  - kiro
+  - gemini
